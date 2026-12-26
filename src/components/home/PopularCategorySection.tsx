@@ -68,7 +68,7 @@ export const PopularCategorySection: React.FC<PopularCategorySectionProps> = ({ 
         <div className="section-header">
           <h2 className="section-title">
             <span className="netflix-red-circle">🔴</span>
-            <span>Popular in OTT Sellers</span>
+            <span>Popular in Chintu Store</span>
           </h2>
           <Link to="/category/movies-series" className="view-all-link">
             <span>View All Streamers</span>

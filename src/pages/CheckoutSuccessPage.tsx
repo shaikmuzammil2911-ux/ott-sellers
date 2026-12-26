@@ -17,7 +17,7 @@ export const CheckoutSuccessPage: React.FC = () => {
   // Direct WhatsApp Sales & Activation redirect to 9441323332
   const whatsappUrl = order 
     ? paymentService.generateWhatsAppOrderUrl(order)
-    : `https://wa.me/919441323332?text=${encodeURIComponent(`Hi OTT Sellers, I just completed order ${orderId} for ₹${amountPaid}. Please verify and dispatch my credentials.`)}`;
+    : `https://wa.me/919441323332?text=${encodeURIComponent(`Hi Chintu Store, I just completed order ${orderId} for ₹${amountPaid}. Please verify and dispatch my credentials.`)}`;
 
   React.useEffect(() => {
     // Automatically trigger WhatsApp redirect after 1.5 seconds if order is present
@@ -40,7 +40,7 @@ export const CheckoutSuccessPage: React.FC = () => {
           <span className="result-badge success">Payment Verified & Order Placed</span>
           <h1 className="result-title">Payment Successful!</h1>
           <p className="result-lead">
-            Thank you for ordering with OTT Sellers. Your subscription has entered our priority dispatch queue.
+            Thank you for ordering with Chintu Store. Your subscription has entered our priority dispatch queue.
           </p>
 
           <div className="order-receipt-summary-box">

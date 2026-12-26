@@ -201,7 +201,7 @@ export const AccountPage: React.FC = () => {
 
                 <div className="support-channels-grid">
                   <a 
-                    href="https://wa.me/919441323332?text=Hi%20OTT%20Sellers%2C%20I%20need%20customer%20support%20assistance."
+                    href="https://wa.me/919441323332?text=Hi%20Chintu%20Store%2C%20I%20need%20customer%20support%20assistance."
                     target="_blank"
                     rel="noreferrer"
                     className="support-channel-card whatsapp"
@@ -215,7 +215,7 @@ export const AccountPage: React.FC = () => {
                   <div className="support-channel-card email">
                     <Mail size={32} className="support-icon" />
                     <h4>Email Inquiries</h4>
-                    <p>helpdesk@ottsellers.vip</p>
+                    <p>helpdesk@chintustore.com</p>
                     <span className="channel-action">Response in 1 hour</span>
                   </div>
                 </div>

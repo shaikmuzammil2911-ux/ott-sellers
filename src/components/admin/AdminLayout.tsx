@@ -92,7 +92,7 @@ export const AdminLayout: React.FC = () => {
           <Link to="/admin/dashboard" className="admin-brand-logo">
             <span className="brand-dot"></span>
             <div className="brand-text">
-              <strong>OTT SELLERS</strong>
+              <strong>CHINTU STORE</strong>
               <span className="brand-badge">ADMIN CMS</span>
             </div>
           </Link>

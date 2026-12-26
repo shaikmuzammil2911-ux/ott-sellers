@@ -60,7 +60,7 @@ export const CustomerReviewsSection: React.FC = () => {
               <span>Customer Reviews & Ratings</span>
             </h2>
             <p className="section-subtitle">
-              Real feedback from thousands of customers who trust OTT Sellers for instant delivery & 4K streaming.
+              Real feedback from thousands of customers who trust Chintu Store for instant delivery & 4K streaming.
             </p>
           </div>
 

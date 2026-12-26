@@ -33,7 +33,7 @@ export const AdminSettingsPage: React.FC = () => {
   const [payWhatsappDesc, setPayWhatsappDesc] = useState('Continue on WhatsApp to confirm your order with our team for manual UPI transfer.');
 
   // General & Branding State
-  const [siteName, setSiteName] = useState('OTT SELLERS');
+  const [siteName, setSiteName] = useState('Chintu Store');
   const [logoUrl, setLogoUrl] = useState('/logo.png');
   const [supportEmail, setSupportEmail] = useState(ADMIN_CONFIG.EMAIL);
   const [supportPhone, setSupportPhone] = useState('+91 9441323332');
@@ -82,11 +82,11 @@ export const AdminSettingsPage: React.FC = () => {
   const [whatsappTagMessage, setWhatsappTagMessage] = useState('Need instant help or quick subscription activation? Chat with us live on WhatsApp!');
   
   // WhatsApp Editable Templates
-  const [whatsappGeneralMsg, setWhatsappGeneralMsg] = useState('Hello OTT Sellers! I have an inquiry regarding subscription services.');
-  const [whatsappCustomerEnquiry, setWhatsappCustomerEnquiry] = useState('Hi OTT Sellers, I would like to know more about {productName}. Can you please assist?');
-  const [whatsappItemEnquiry, setWhatsappItemEnquiry] = useState('Hi OTT Sellers! Is {productName} ({duration}) available for instant activation at ₹{price}?');
+  const [whatsappGeneralMsg, setWhatsappGeneralMsg] = useState('Hello Chintu Store! I have an inquiry regarding subscription services.');
+  const [whatsappCustomerEnquiry, setWhatsappCustomerEnquiry] = useState('Hi Chintu Store, I would like to know more about {productName}. Can you please assist?');
+  const [whatsappItemEnquiry, setWhatsappItemEnquiry] = useState('Hi Chintu Store! Is {productName} ({duration}) available for instant activation at ₹{price}?');
   const [whatsappOrderTemplate, setWhatsappOrderTemplate] = useState(DEFAULT_WHATSAPP_SETTINGS.orderMessageTemplate);
-  const [whatsappContactMessage, setWhatsappContactMessage] = useState('Hi OTT Sellers Team, I am reaching out from your website contact page.');
+  const [whatsappContactMessage, setWhatsappContactMessage] = useState('Hi Chintu Store Team, I am reaching out from your website contact page.');
 
   // Footer CMS State
   const [footerDesc, setFooterDesc] = useState(DEFAULT_FOOTER_SETTINGS.description);
@@ -134,7 +134,7 @@ export const AdminSettingsPage: React.FC = () => {
         setPayWhatsappDesc(paySettings.whatsapp?.description || 'Continue on WhatsApp to confirm your order with our team for manual UPI transfer.');
       }
 
-      setSiteName(s.siteName || 'OTT SELLERS');
+      setSiteName(s.siteName || 'Chintu Store');
       setLogoUrl(s.logoUrl || '/logo.png');
       setSupportEmail(s.supportEmail || ADMIN_CONFIG.EMAIL);
       setSupportPhone(s.supportPhone || '+91 9441323332');
@@ -181,11 +181,11 @@ export const AdminSettingsPage: React.FC = () => {
       setWhatsappActive(ws.isActive ?? true);
       setWhatsappPosition(ws.position || 'bottom-right');
       setWhatsappTagMessage(ws.tagMessage || DEFAULT_WHATSAPP_SETTINGS.tagMessage);
-      setWhatsappGeneralMsg(ws.generalMessage || 'Hello OTT Sellers! I have an inquiry regarding subscription services.');
-      setWhatsappCustomerEnquiry(ws.customerEnquiryTemplate || 'Hi OTT Sellers, I would like to know more about {productName}. Can you please assist?');
-      setWhatsappItemEnquiry(ws.itemEnquiryTemplate || 'Hi OTT Sellers! Is {productName} ({duration}) available for instant activation at ₹{price}?');
+      setWhatsappGeneralMsg(ws.generalMessage || 'Hello Chintu Store! I have an inquiry regarding subscription services.');
+      setWhatsappCustomerEnquiry(ws.customerEnquiryTemplate || 'Hi Chintu Store, I would like to know more about {productName}. Can you please assist?');
+      setWhatsappItemEnquiry(ws.itemEnquiryTemplate || 'Hi Chintu Store! Is {productName} ({duration}) available for instant activation at ₹{price}?');
       setWhatsappOrderTemplate(ws.orderMessageTemplate || DEFAULT_WHATSAPP_SETTINGS.orderMessageTemplate);
-      setWhatsappContactMessage(ws.contactMessageTemplate || 'Hi OTT Sellers Team, I am reaching out from your website contact page.');
+      setWhatsappContactMessage(ws.contactMessageTemplate || 'Hi Chintu Store Team, I am reaching out from your website contact page.');
 
       // Footer
       setFooterDesc(footer.description || DEFAULT_FOOTER_SETTINGS.description);
@@ -505,7 +505,7 @@ export const AdminSettingsPage: React.FC = () => {
   };
 
   const cleanPhone = whatsappNumber.replace(/[^0-9]/g, '');
-  const previewWhatsAppUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(whatsappGeneralMsg || 'Hi OTT Sellers! I need instant subscription assistance.')}`;
+  const previewWhatsAppUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(whatsappGeneralMsg || 'Hi Chintu Store! I need instant subscription assistance.')}`;
 
   return (
     <div className="admin-page-container">
@@ -893,7 +893,7 @@ export const AdminSettingsPage: React.FC = () => {
                 className="admin-form-input"
                 value={whatsappGeneralMsg}
                 onChange={(e) => setWhatsappGeneralMsg(e.target.value)}
-                placeholder="e.g. Hello OTT Sellers! I have an inquiry regarding subscription services."
+                placeholder="e.g. Hello Chintu Store! I have an inquiry regarding subscription services."
               />
             </div>
 
@@ -910,7 +910,7 @@ export const AdminSettingsPage: React.FC = () => {
                 className="admin-form-input"
                 value={whatsappCustomerEnquiry}
                 onChange={(e) => setWhatsappCustomerEnquiry(e.target.value)}
-                placeholder="e.g. Hi OTT Sellers, I would like to know more about {productName}."
+                placeholder="e.g. Hi Chintu Store, I would like to know more about {productName}."
               />
             </div>
 
@@ -927,7 +927,7 @@ export const AdminSettingsPage: React.FC = () => {
                 className="admin-form-input"
                 value={whatsappItemEnquiry}
                 onChange={(e) => setWhatsappItemEnquiry(e.target.value)}
-                placeholder="e.g. Hi OTT Sellers! Is {productName} ({duration}) available for ₹{price}?"
+                placeholder="e.g. Hi Chintu Store! Is {productName} ({duration}) available for ₹{price}?"
               />
             </div>
 
@@ -960,7 +960,7 @@ export const AdminSettingsPage: React.FC = () => {
                 className="admin-form-input"
                 value={whatsappContactMessage}
                 onChange={(e) => setWhatsappContactMessage(e.target.value)}
-                placeholder="e.g. Hi OTT Sellers Team, I am reaching out from your website contact page."
+                placeholder="e.g. Hi Chintu Store Team, I am reaching out from your website contact page."
               />
             </div>
 

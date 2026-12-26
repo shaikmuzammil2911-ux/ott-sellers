@@ -190,7 +190,7 @@ export const ProductDetailPage: React.FC = () => {
   let whatsappUrl = '#';
   try {
     const targetPhone = String(whatsAppSettings?.number || '919441323332').replace(/[^0-9]/g, '');
-    const enquiryTemplate = whatsAppSettings?.itemEnquiryTemplate || 'Hi OTT Sellers! Is {productName} ({duration}) available for instant activation at ₹{price}?';
+    const enquiryTemplate = whatsAppSettings?.itemEnquiryTemplate || 'Hi Chintu Store! Is {productName} ({duration}) available for instant activation at ₹{price}?';
     const whatsappMessage = typeof ottApi?.formatWhatsAppEnquiryMessage === 'function'
       ? ottApi.formatWhatsAppEnquiryMessage(enquiryTemplate, {
           productName: product.name || 'OTT Subscription',
@@ -198,10 +198,10 @@ export const ProductDetailPage: React.FC = () => {
           price: effectivePrice,
           category: product.categoryName || product.categorySlug || 'OTT'
         })
-      : `Hi OTT Sellers! Is ${product.name || 'OTT Subscription'} (${selectedDuration}) available?`;
+      : `Hi Chintu Store! Is ${product.name || 'OTT Subscription'} (${selectedDuration}) available?`;
     whatsappUrl = `https://wa.me/${targetPhone}?text=${encodeURIComponent(whatsappMessage)}`;
   } catch {
-    whatsappUrl = `https://wa.me/919441323332?text=${encodeURIComponent(`Hi OTT Sellers! Interested in ${product.name || 'OTT Subscription'}`)}`;
+    whatsappUrl = `https://wa.me/919441323332?text=${encodeURIComponent(`Hi Chintu Store! Interested in ${product.name || 'OTT Subscription'}`)}`;
   }
 
   return (

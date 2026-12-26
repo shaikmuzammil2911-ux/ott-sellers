@@ -46,7 +46,7 @@ export const AdminLoginPage: React.FC = () => {
             <Lock size={28} />
           </div>
           <span className="admin-super-tag">ADMINISTRATOR PORTAL</span>
-          <h1 className="admin-auth-title">OTT SELLERS CMS</h1>
+          <h1 className="admin-auth-title">CHINTU STORE CMS</h1>
           <p className="admin-auth-subtitle">
             Secure administrative control panel & live Supabase database management.
           </p>

@@ -182,7 +182,7 @@ export const CartPage: React.FC = () => {
         customerName: fullName,
         customerEmail: email,
         customerPhone: whatsapp || phone,
-        description: `OTT Sellers - ${items.length} Subscriptions Order`,
+        description: `Chintu Store - ${items.length} Subscriptions Order`,
         onSuccess: async (paymentId: string) => {
           const paymentNotes = [
             remarks.trim() ? `Customer Note: ${remarks.trim()}` : null,

@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
         {/* Brand Column */}
         <div className="footer-col brand-col">
           <Link to="/" className="footer-logo-link">
-            <img src={getCleanImageUrl(logoUrl)} alt="OTT Sellers" className="footer-logo-img" />
+            <img src={getCleanImageUrl(logoUrl)} alt="Chintu Store" className="footer-logo-img" />
           </Link>
           <div className="footer-brand-tagline">
             <span className="dash-green">—</span> {footer.tagline || 'STREAM MORE. PAY LESS.'} <span className="dash-blue">—</span>
@@ -141,13 +141,13 @@ export const Footer: React.FC = () => {
       {/* Bottom Bar */}
       <div className="footer-bottom-bar">
         <div className="container footer-bottom-container">
-          <p>{footer.copyrightText || `© ${new Date().getFullYear()} OTT Sellers. All rights reserved.`}</p>
+          <p>{footer.copyrightText || `© ${new Date().getFullYear()} Chintu Store. All rights reserved.`}</p>
           <div className="footer-bottom-tagline">
             <span>Binge More</span>
             <span className="dot">•</span>
             <span>Save More</span>
             <span className="dot">•</span>
-            <span>OTT Sellers</span>
+            <span>Chintu Store</span>
           </div>
         </div>
       </div>

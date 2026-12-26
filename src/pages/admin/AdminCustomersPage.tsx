@@ -195,7 +195,7 @@ export const AdminCustomersPage: React.FC = () => {
                       <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
                         {c.phone && (
                           <a
-                            href={`https://wa.me/${c.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${c.name}, greetings from OTT SELLERS!`)}`}
+                            href={`https://wa.me/${c.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${c.name}, greetings from Chintu Store!`)}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             style={{
@@ -297,7 +297,7 @@ export const AdminCustomersPage: React.FC = () => {
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingTop: '8px', borderTop: '1px solid #1e293b', gap: '8px' }}>
                 {c.phone ? (
                   <a
-                    href={`https://wa.me/${c.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${c.name}, greetings from OTT SELLERS!`)}`}
+                    href={`https://wa.me/${c.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${c.name}, greetings from Chintu Store!`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{

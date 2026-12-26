@@ -51,7 +51,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     });
 
     const mailOptions = {
-      from: process.env.SMTP_FROM || `"OTT SELLERS Support" <${cleanUser}>`,
+      from: process.env.SMTP_FROM || `"Chintu Store Support" <${cleanUser}>`,
       to: recipientEmail,
       subject,
       text: text || '',

@@ -55,7 +55,7 @@ export const OrderDetailPage: React.FC = () => {
     );
   }
 
-  const whatsappMessage = `Hi OTT Sellers, I need help with Order ${order.id}.`;
+  const whatsappMessage = `Hi Chintu Store, I need help with Order ${order.id}.`;
   const whatsappUrl = `https://wa.me/919441323332?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (

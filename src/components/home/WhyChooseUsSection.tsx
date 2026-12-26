@@ -35,7 +35,7 @@ export const WhyChooseUsSection: React.FC = () => {
       <div className="container">
         <div className="section-header center-aligned">
           <div className="center-header-content">
-            <span className="subtitle-badge">THE OTT SELLERS ADVANTAGE</span>
+            <span className="subtitle-badge">THE CHINTU STORE ADVANTAGE</span>
             <h2 className="section-title centered">Why Thousands of Streamers Trust Us</h2>
             <p className="section-subtitle">
               We make premium digital entertainment accessible, affordable, and completely hassle-free.

@@ -367,7 +367,7 @@ export const AdminOrdersPage: React.FC = () => {
                 <div>
                   <span style={{ fontSize: '0.72rem', color: '#64748b', display: 'block' }}>WhatsApp:</span>
                   <a
-                    href={`https://wa.me/${(selectedOrder.customerWhatsApp || selectedOrder.customerMobile || '919441323332').replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${selectedOrder.customerName}, this is OTT SELLERS Regarding your Order #${selectedOrder.id}`)}`}
+                    href={`https://wa.me/${(selectedOrder.customerWhatsApp || selectedOrder.customerMobile || '919441323332').replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${selectedOrder.customerName}, this is Chintu Store regarding your Order #${selectedOrder.id}`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{ color: '#25d366', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '4px', textDecoration: 'none' }}

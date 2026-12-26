@@ -222,7 +222,7 @@ export const CourseDetailPage: React.FC = () => {
               </div>
 
               <a
-                href={`https://wa.me/919441323332?text=${encodeURIComponent(`Hello OTT SELLERS, I would like to enquire about the course: "${course.title}".`)}`}
+                href={`https://wa.me/919441323332?text=${encodeURIComponent(`Hello Chintu Store, I would like to enquire about the course: "${course.title}".`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

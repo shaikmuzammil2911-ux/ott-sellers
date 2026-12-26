@@ -45,7 +45,7 @@ export const RegisterPage: React.FC = () => {
       <div className="container">
         <div className="auth-card register-mode">
           <div className="auth-header">
-            <img src="/logo.png" alt="OTT Sellers" className="auth-brand-logo" />
+            <img src="/logo.png" alt="Chintu Store" className="auth-brand-logo" />
             <h1 className="auth-title">Create New Account</h1>
             <p className="auth-sub">Join 50,000+ happy streamers and manage all your subscriptions in one place.</p>
           </div>

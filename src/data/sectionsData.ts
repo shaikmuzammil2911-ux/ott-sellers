@@ -65,7 +65,7 @@ export const INITIAL_HOMEPAGE_SECTIONS: HomepageSectionCMS[] = [
     id: 'sec-why-us',
     sectionKey: 'why_choose_us',
     name: 'Why Choose Us / Trust Badges',
-    title: 'Why Choose OTT SELLERS',
+    title: 'Why Choose Chintu Store',
     displayOrder: 6,
     isActive: true,
     settings: {},

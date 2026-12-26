@@ -31,7 +31,7 @@ export const INITIAL_ORDERS: Order[] = [
         price: 999,
         quantity: 1,
         credentials: {
-          email: 'user.ots.net49@ottsellers.vip',
+          email: 'user.cs.net49@chintustore.com',
           profilePin: '7821 (Profile Slot 3: "Alex")',
           instruction: 'Login using the provided email & password on your TV/Phone and select Profile Slot 3.'
         }

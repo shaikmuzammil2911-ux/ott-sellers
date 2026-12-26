@@ -84,7 +84,7 @@ export const DEFAULT_OFFERS_PAGE_CMS: OffersPageCMS = {
 export const DEFAULT_FOOTER_SETTINGS: FooterSettings = {
   description: "India's most trusted digital subscription platform. Enjoy verified premium OTT accounts, instant automated credentials delivery, full replacement guarantee and 24/7 dedicated WhatsApp support.",
   tagline: "STREAM MORE. PAY LESS.",
-  copyrightText: `© ${new Date().getFullYear()} OTT Sellers. All rights reserved.`,
+  copyrightText: `© ${new Date().getFullYear()} Chintu Store. All rights reserved.`,
   contactEmail: 'OttSellers1@gmail.com',
   contactPhone: '+91 9441323332',
   whatsappNumber: '9441323332',
@@ -115,10 +115,10 @@ export const DEFAULT_WHATSAPP_SETTINGS: WhatsAppSettings = {
   position: 'bottom-right',
   displayPages: 'all',
   tagMessage: 'Need instant help or quick subscription activation? Chat with us live on WhatsApp!',
-  generalMessageTemplate: 'Hi OTT Sellers, I would like more information about your subscription services.',
-  customerEnquiryTemplate: 'Hi OTT Sellers, I have an enquiry regarding subscription plans and instant activation.',
-  itemEnquiryTemplate: 'Hi OTT Sellers, I am interested in purchasing "{{item_name}}" ({{plan}}). Please guide me with activation details.',
-  orderMessageTemplate: `Hello OTT Sellers, I would like to place an order:
+  generalMessageTemplate: 'Hi Chintu Store, I would like more information about your subscription services.',
+  customerEnquiryTemplate: 'Hi Chintu Store, I have an enquiry regarding subscription plans and instant activation.',
+  itemEnquiryTemplate: 'Hi Chintu Store, I am interested in purchasing "{{item_name}}" ({{plan}}). Please guide me with activation details.',
+  orderMessageTemplate: `Hello Chintu Store, I would like to place an order:
 Order ID: {{order_id}}
 Customer: {{customer_name}} ({{customer_phone}})
 Items:
@@ -128,7 +128,7 @@ Coupon Applied: {{coupon_code}} (Discount: ₹{{discount}})
 Final Total: ₹{{final_amount}}
 Payment Status: {{payment_status}}
 Please verify and send credentials.`,
-  contactMessageTemplate: 'Hi OTT Sellers support, I need assistance regarding my recent order.',
+  contactMessageTemplate: 'Hi Chintu Store support, I need assistance regarding my recent order.',
   updatedAt: Date.now()
 };
 
@@ -156,7 +156,7 @@ export const DEFAULT_REFERRAL_SETTINGS: ReferralSettings = {
   rewardAmount: 50,
   rewardUnit: 'INR',
   referralCodePrefix: 'REF',
-  shareMessage: "Hey! I save up to 80% on OTT subscriptions using OTT Sellers. Use my link to get instant cashback on your first purchase!",
+  shareMessage: "Hey! I save up to 80% on OTT subscriptions using Chintu Store. Use my link to get instant cashback on your first purchase!",
   rules: [
     'Share your unique referral link or code with friends.',
     'When your friend makes their first purchase, they get an extra 10% off.',
@@ -2128,7 +2128,7 @@ export const ottApi = {
       if (!error && data) {
         const settings: AdminSettings = {
           id: data.id,
-          siteName: data.site_name || 'OTT SELLERS',
+          siteName: data.site_name || 'Chintu Store',
           logoUrl: data.logo_url || '/logo.png',
           supportEmail: data.support_email || ADMIN_CONFIG.EMAIL,
           supportPhone: data.support_phone || '+91 9441323332',
@@ -2152,7 +2152,7 @@ export const ottApi = {
 
     return {
       id: 'global',
-      siteName: 'OTT SELLERS',
+      siteName: 'Chintu Store',
       logoUrl: '/logo.png',
       supportEmail: ADMIN_CONFIG.EMAIL,
       supportPhone: '+91 9441323332',
@@ -2892,7 +2892,7 @@ export const ottApi = {
     price?: number | string;
     category?: string;
   }): string {
-    const defaultTemplate = DEFAULT_WHATSAPP_SETTINGS.itemEnquiryTemplate || 'Hi OTT Sellers! Is {productName} ({duration}) available for instant activation at ₹{price}?';
+    const defaultTemplate = DEFAULT_WHATSAPP_SETTINGS.itemEnquiryTemplate || 'Hi Chintu Store! Is {productName} ({duration}) available for instant activation at ₹{price}?';
     const base = template || defaultTemplate;
     const prodName = itemData.productName || itemData.item_name || 'Subscription Plan';
     const planDuration = itemData.duration || itemData.plan || '1 Month';

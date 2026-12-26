@@ -37,7 +37,7 @@ export const LoginPage: React.FC = () => {
       <div className="container">
         <div className="auth-card">
           <div className="auth-header">
-            <img src="/logo.png" alt="OTT Sellers" className="auth-brand-logo" />
+            <img src="/logo.png" alt="Chintu Store" className="auth-brand-logo" />
             <h1 className="auth-title">Customer Login</h1>
             <p className="auth-sub">Access your subscriptions, order tracking, and account settings.</p>
           </div>
@@ -91,7 +91,7 @@ export const LoginPage: React.FC = () => {
 
           <div className="auth-footer-prompt">
             <p>
-              Don't have an OTT Sellers account?{' '}
+              Don't have a Chintu Store account?{' '}
               <Link to="/register" className="auth-action-link">
                 Create Account <ArrowRight size={14} />
               </Link>

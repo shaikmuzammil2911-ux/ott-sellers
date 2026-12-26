@@ -1,5 +1,5 @@
 -- ====================================================================
--- OTT SELLERS — LATEST COMPLETE SUPABASE DATABASE SCHEMA & SEED SCRIPT
+-- CHINTU STORE — LATEST COMPLETE SUPABASE DATABASE SCHEMA & SEED SCRIPT
 -- Execute this entire script in Supabase Dashboard -> SQL Editor
 -- (Project URL: https://akupmiajdyojhfhdtwft.supabase.co)
 -- ====================================================================
@@ -557,7 +557,7 @@ CREATE TABLE IF NOT EXISTS public.audit_logs (
 -- ====================================================================
 CREATE TABLE IF NOT EXISTS public.admin_settings (
   id TEXT PRIMARY KEY DEFAULT 'global',
-  site_name TEXT DEFAULT 'OTT SELLERS',
+  site_name TEXT DEFAULT 'Chintu Store',
   support_email TEXT DEFAULT 'OttSellers1@gmail.com',
   support_phone TEXT DEFAULT '+91 9441323332',
   support_whatsapp TEXT DEFAULT '9441323332',
@@ -572,7 +572,7 @@ CREATE TABLE IF NOT EXISTS public.admin_settings (
   footer_settings JSONB DEFAULT '{
     "description": "India''s most trusted digital subscription platform. Enjoy verified premium OTT accounts, instant automated credentials delivery, full replacement guarantee and 24/7 dedicated WhatsApp support.",
     "tagline": "STREAM MORE. PAY LESS.",
-    "copyrightText": "© 2026 OTT Sellers. All rights reserved.",
+    "copyrightText": "© 2026 Chintu Store. All rights reserved.",
     "contactEmail": "OttSellers1@gmail.com",
     "contactPhone": "+91 9441323332",
     "whatsappNumber": "9441323332",
@@ -601,14 +601,14 @@ CREATE TABLE IF NOT EXISTS public.admin_settings (
     "position": "bottom-right",
     "displayPages": "all",
     "tagMessage": "Need instant help or quick subscription activation? Chat with us live on WhatsApp!",
-    "orderMessageTemplate": "Hello OTT Sellers, I would like to place an order:\nOrder ID: {{order_id}}\nCustomer: {{customer_name}} ({{customer_phone}})\nItems:\n{{items}}\nSubtotal: ₹{{subtotal}}\nCoupon Applied: {{coupon_code}} (Discount: ₹{{discount}})\nFinal Total: ₹{{final_amount}}\nPayment Status: {{payment_status}}\nPlease verify and send credentials."
+    "orderMessageTemplate": "Hello Chintu Store, I would like to place an order:\nOrder ID: {{order_id}}\nCustomer: {{customer_name}} ({{customer_phone}})\nItems:\n{{items}}\nSubtotal: ₹{{subtotal}}\nCoupon Applied: {{coupon_code}} (Discount: ₹{{discount}})\nFinal Total: ₹{{final_amount}}\nPayment Status: {{payment_status}}\nPlease verify and send credentials."
   }'::jsonb,
   referral_settings JSONB DEFAULT '{
     "isEnabled": true,
     "rewardAmount": 50,
     "rewardUnit": "INR",
     "referralCodePrefix": "REF",
-    "shareMessage": "Hey! I save up to 80% on OTT subscriptions using OTT Sellers. Use my link to get instant cashback on your first purchase!",
+    "shareMessage": "Hey! I save up to 80% on OTT subscriptions using Chintu Store. Use my link to get instant cashback on your first purchase!",
     "rules": [
       "Share your unique referral link or code with friends.",
       "When your friend makes their first purchase, they get an extra 10% off.",
@@ -788,10 +788,10 @@ BEGIN
     WHERE table_name = 'profiles' AND column_name = 'id' AND data_type = 'uuid'
   ) THEN
     INSERT INTO public.profiles (name, email, phone, role)
-    VALUES ('OTT Sellers Admin', 'OttSellers1@gmail.com', '+91 9441323332', 'admin');
+    VALUES ('Chintu Store Admin', 'OttSellers1@gmail.com', '+91 9441323332', 'admin');
   ELSE
     INSERT INTO public.profiles (id, name, email, phone, role)
-    VALUES ('admin-1', 'OTT Sellers Admin', 'OttSellers1@gmail.com', '+91 9441323332', 'admin')
+    VALUES ('admin-1', 'Chintu Store Admin', 'OttSellers1@gmail.com', '+91 9441323332', 'admin')
     ON CONFLICT (id) DO UPDATE SET 
       name = EXCLUDED.name,
       email = EXCLUDED.email, 
@@ -807,7 +807,7 @@ INSERT INTO public.admin_settings (
 )
 VALUES (
   'global', 
-  'OTT SELLERS', 
+  'Chintu Store', 
   'OttSellers1@gmail.com', 
   '+91 9441323332', 
   '9441323332', 
@@ -1089,7 +1089,7 @@ VALUES
   ('sec-featured', 'featured', 'Featured & Trending Subscriptions', 'Featured Subscriptions', 'Top Handpicked Deals', 'Best value OTT streaming passes with instant delivery.', NULL, 3, 3, true),
   ('sec-courses', 'courses', 'Courses & Masterclass Bundles', 'Masterclasses & Learning Bundles', 'Upgrade Your Digital Skills', 'Get access to premium masterclasses and creative tools.', NULL, 4, 4, true),
   ('sec-reviews', 'reviews', 'Customer Reviews & Ratings', 'Customer Reviews', 'Verified Testimonials', 'Read what our happy subscribers have to say.', NULL, 5, 5, true),
-  ('sec-why-us', 'why_choose_us', 'Why Choose Us / Trust Badges', 'Why Choose OTT SELLERS', 'Verified & Fast', 'Verified streaming, zero buffer, instant WhatsApp dispatch.', NULL, 6, 6, true),
+  ('sec-why-us', 'why_choose_us', 'Why Choose Us / Trust Badges', 'Why Choose Chintu Store', 'Verified & Fast', 'Verified streaming, zero buffer, instant WhatsApp dispatch.', NULL, 6, 6, true),
   ('sec-notifications', 'notifications', 'Live Purchase Popup Notifications', 'Live Purchase Notification', 'Real-Time Sales Alerts', 'Real-time sales alerts popups.', NULL, 7, 7, true)
 ON CONFLICT (section_key) DO UPDATE SET
   name = EXCLUDED.name,

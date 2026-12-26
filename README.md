@@ -1,15 +1,15 @@
-# OTT SELLERS — Stream More. Pay Less.
+# Chintu Store — Stream More. Pay Less.
 
-Official modern customer-facing e-commerce web platform for **OTT SELLERS**.
+Official modern customer-facing e-commerce web platform for **Chintu Store**.
 
-Built with React 18, TypeScript, Vite, and custom CSS design system matching the OTT SELLERS brand visual identity.
+Built with React 18, TypeScript, Vite, and custom CSS design system matching the Chintu Store brand visual identity.
 
 ---
 
 ## 🌟 Key Features & Complete Customer Flow
 
 1. **Brand Identity & Aesthetics**:
-   - Deep navy, brand red, blue, orange, green, and white color palette directly derived from the official OTT SELLERS logo.
+   - Deep navy, brand red, blue, orange, green, and white color palette directly derived from the official Chintu Store logo.
    - Cinematic OTT marketplace hero with glowing ambient lights, streaming brand pills, and multi-device preview.
    - Fully responsive design engineered for large screens, desktops, laptops, tablets, and smartphones.
 
@@ -27,7 +27,7 @@ Built with React 18, TypeScript, Vite, and custom CSS design system matching the
    - **Cart** (`/cart`): Persistent cart state via LocalStorage, plan duration badges, quantity controls, price calculation, and checkout trigger.
    - **Checkout Experience** (`/checkout`):
      - Customer contact details (Full Name, WhatsApp Number, Mobile, Email).
-     - Multi-option payment UI (UPI QR Code & ID `ottsellers@upi`, Card, Net Banking).
+     - Multi-option payment UI (UPI QR Code & ID `chintustore@upi`, Card, Net Banking).
      - Payment screenshot upload with live image preview.
    - **Order Lifecycle & History**:
      - Payment Success (`/checkout/success`) with Order ID (`OTS-2026-XXXXX`), receipt details, and WhatsApp verification.
@@ -71,7 +71,7 @@ npm run build
 
 ```
 ├── public/
-│   ├── logo.png                # Official OTT SELLERS logo
+│   ├── logo.png                # Official Chintu Store logo
 │   └── desktop-reference.png   # Design reference
 ├── src/
 │   ├── components/
@@ -100,4 +100,4 @@ npm run build
 
 ---
 
-© 2026 OTT SELLERS. All rights reserved.
+© 2026 Chintu Store. All rights reserved.

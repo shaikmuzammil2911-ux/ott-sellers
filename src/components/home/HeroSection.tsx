@@ -203,7 +203,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ groupId, bannerId, dis
             >
               <img 
                 src={bgUrl || '/hero-bg.png'} 
-                alt={currentBanner.title || 'OTT Sellers Banner'} 
+                alt={currentBanner.title || 'Chintu Store Banner'} 
                 className="hero-media-preload"
                 loading="eager"
                 onError={(e) => {

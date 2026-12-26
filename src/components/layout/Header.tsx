@@ -98,10 +98,10 @@ export const Header: React.FC = () => {
       {/* Desktop & Main Header Row */}
       <div className="container header-container">
         {/* Brand Logo */}
-        <Link to="/" className="header-logo" aria-label="OTT Sellers Home">
+        <Link to="/" className="header-logo" aria-label="Chintu Store Home">
           <img 
             src={getCleanImageUrl(logoUrl)} 
-            alt="OTT Sellers - Stream More. Pay Less." 
+            alt="Chintu Store - Stream More. Pay Less." 
             className="brand-logo-img"
           />
         </Link>
@@ -235,7 +235,7 @@ export const Header: React.FC = () => {
         <div className="mobile-drawer-overlay" onClick={() => setIsMobileDrawerOpen(false)}>
           <div className="mobile-drawer" onClick={(e) => e.stopPropagation()}>
             <div className="mobile-drawer-header">
-              <img src="/logo.png" alt="OTT Sellers" className="drawer-logo" />
+              <img src="/logo.png" alt="Chintu Store" className="drawer-logo" />
               <button 
                 className="close-drawer-btn" 
                 onClick={() => setIsMobileDrawerOpen(false)}
@@ -298,7 +298,7 @@ export const Header: React.FC = () => {
 
             <div className="mobile-drawer-footer">
               <a 
-                href={`https://wa.me/${supportPhone.replace(/[^0-9]/g, '')}?text=Hi%20OTT%20Sellers%2C%20I%20have%20an%20enquiry%20regarding%20subscriptions.`}
+                href={`https://wa.me/${supportPhone.replace(/[^0-9]/g, '')}?text=Hi%20Chintu%20Store%2C%20I%20have%20an%20enquiry%20regarding%20subscriptions.`}
                 target="_blank" 
                 rel="noreferrer"
                 className="drawer-whatsapp-btn"

@@ -117,7 +117,7 @@ export const CheckoutPage: React.FC = () => {
         customerName: fullName,
         customerEmail: email,
         customerPhone: whatsappNumber,
-        description: `OTT Sellers - ${items.length} Subscriptions Order`,
+        description: `Chintu Store - ${items.length} Subscriptions Order`,
         onSuccess: async (paymentId: string) => {
           const newOrder = await ottApi.createOrder({
             customerName: fullName,
@@ -377,7 +377,7 @@ export const CheckoutPage: React.FC = () => {
 
               <div className="checkout-support-box">
                 <a 
-                  href={`https://wa.me/919441323332?text=${encodeURIComponent(`Hi OTT Sellers, I am at checkout for ₹${totalPrice}. Need help with payment.`)}`}
+                  href={`https://wa.me/919441323332?text=${encodeURIComponent(`Hi Chintu Store, I am at checkout for ₹${totalPrice}. Need help with payment.`)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="checkout-whatsapp-btn"

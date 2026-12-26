@@ -48,16 +48,16 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({ customMessage })
     const path = location.pathname;
     if (path.startsWith('/product/')) {
       const slug = path.replace('/product/', '');
-      return `Hi OTT Sellers, I am interested in ${slug.replace(/-/g, ' ')}. Could you assist me with plans and instant activation?`;
+      return `Hi Chintu Store, I am interested in ${slug.replace(/-/g, ' ')}. Could you assist me with plans and instant activation?`;
     }
     if (path === '/cart') {
-      return 'Hi OTT Sellers, I need help with my cart and payment verification.';
+      return 'Hi Chintu Store, I need help with my cart and payment verification.';
     }
     if (path.startsWith('/account/orders/')) {
       const orderId = path.split('/').pop();
-      return `Hi OTT Sellers, I need help with Order ${orderId}.`;
+      return `Hi Chintu Store, I need help with Order ${orderId}.`;
     }
-    return settings?.generalMessage || 'Hi OTT Sellers! I have an enquiry regarding subscription plans and instant delivery.';
+    return settings?.generalMessage || 'Hi Chintu Store! I have an enquiry regarding subscription plans and instant delivery.';
   };
 
   const phone = (settings?.number || '919441323332').replace(/[^0-9]/g, '');
@@ -68,7 +68,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({ customMessage })
       {showTooltip && (
         <div className="whatsapp-tooltip-card">
           <div className="tooltip-header">
-            <strong>OTT Sellers Support</strong>
+            <strong>Chintu Store Support</strong>
             <button 
               className="tooltip-close" 
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); setShowTooltip(false); }}

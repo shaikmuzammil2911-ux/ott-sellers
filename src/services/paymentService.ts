@@ -101,7 +101,7 @@ export const paymentService = {
         key: razorpayKey,
         amount: Math.round(options.amount * 100), // in paise
         currency: 'INR',
-        name: 'OTT SELLERS',
+        name: 'Chintu Store',
         description: options.description,
         image: '/logo.png',
         handler: function (response: any) {
@@ -151,7 +151,7 @@ export const paymentService = {
     const itemsSummary = order.items.map(it => `• ${it.name} (Qty: ${it.quantity})`).join('\n');
     
     const message = 
-`*NEW ORDER VERIFICATION — OTT SELLERS*
+`*NEW ORDER VERIFICATION — CHINTU STORE*
 ━━━━━━━━━━━━━━━━━━━━
 *Order ID:* ${order.id}
 *Amount Paid:* ₹${order.total}
